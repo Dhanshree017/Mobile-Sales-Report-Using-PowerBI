@@ -12,7 +12,7 @@ Data transformation, schema structuring, and quality checks were completed using
 ### 1. Executive Dashboard Page (`Dashboard.png`)
 *The primary overview tab designed for leadership to monitor business health, product performance, geographic reach, and payment preferences at a glance.*
 
-![Executive Dashboard Overview](Dashboard.png)
+![Executive Dashboard Overview](Mobile_Sales/Dashboard.png)
 
 #### Detailed Visual Analysis:
 * **KPI Header Cards:**
@@ -42,7 +42,7 @@ Data transformation, schema structuring, and quality checks were completed using
 ### 2. Month-to-Date (MTD) Report Page (`MTD.png`)
 *A specialized drill-down page dedicated to evaluating month-to-date sales momentum, tracking mid-month target pacing across specific brands, years, and models.*
 
-![Month-to-Date Report](MTD.png)
+![Month-to-Date Report](Mobile_Sales/MTD.png)
 
 #### Detailed Visual Analysis:
 * **Dynamic Filtered KPIs:**
@@ -59,7 +59,7 @@ Data transformation, schema structuring, and quality checks were completed using
 ### 3. Same Period Last Year (SPLY) Analysis Page (`Same Period Last Year.png`)
 *An essential time-intelligence screen that benchmarks ongoing sales metrics directly against corresponding historical performance periods from prior years.*
 
-![Same Period Last Year Analysis](Same%20Period%20Last%20Year.png)
+![Same Period Last Year Analysis](Mobile_Sales/Same%20Period%20Last%20Year.png)
 
 #### Detailed Visual Analysis:
 * **Historical YoY Table Matrix:**
